@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABC Mobiles</title>
+    <link href="common.css" rel="stylesheet"/>
+    <link href="images/mobile1.jpg" rel="icon"/>
+    <style>
+       #main section{
+        height: 500px;
+        width: 500px;
+        border: 1px solid red;
+       }
+
+       #main section div{
+        padding:10px;
+        background-color:blue;
+        width:100px;
+        color:white;
+        animation-name: mb1;
+        animation-duration: 3s;
+        animation-iteration-count: infinite;
+       }
+
+@keyframes mb1 {
+  from {
+    transform: translateX(0);
+    background-color: orange;
+  }
+
+  to {
+    transform: translateX(300px);
+    background-color: green;
+  }
+  
+}
+    </style>
+</head>
+<body>
+    <header>
+        <img src="images/mobile1.jpg" alt="no image"/>
+        <h1>abc Mobiles</h1>
+        <div><a href="home.html">Home</a></div>
+    </header>
+   
+    <article id="main">
+        <h2>Animation Demo</h2>
+        <section>
+            <div>Mobile</div>
+        </section>
+    </article>
+    <footer>
+            Copyrights reserved @copy;2026
+    </footer>
+</body>
+</html>
