@@ -171,7 +171,9 @@ Workflow of Browser
 
  Overall Functional Componet is easy to maintain state and to write a code in simple
 
-
+default export : 
+	default export can be imported without enclosing in curly brace.
+	only one function can be exported defaultly
 
 
 
