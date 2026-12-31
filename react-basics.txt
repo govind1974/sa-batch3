@@ -1,0 +1,261 @@
+React
+  It is Front end development framework
+
+Why react is used?
+  It uses Virtual Dom for fast rendering
+  To create a Component and  custom tags
+  To do Routing in client side (browser)
+  Maintain state using hooks for functional Component
+  Create child components
+  Can make back end API calls
+
+Virtual DOM
+   If any DOM element is changed, Browser will re-render entire page
+   React engine creates a Virtual DOM by copying the Original DOM
+   If the state is changed then it updates in the Virtual DOM
+   It uses Re-Concilation logic
+       Finding diff between two DOMs
+   It identifies which DOM element is changed and then it get the REf of DOM element
+   Finally it updates that specific DOM element
+
+   
+How to create new project in React
+  npm create vite@latest myfirstapp
+    Select a framework : React
+    SElect a variant   : javascript
+    Select a linter    : Eslint
+    Add Dev vite tools : No
+    install with NPM   : Yes
+
+Vite
+  It is a tool to create a project , 
+  It provides the server
+  It builds the project and deploy it in server
+
+react compiler/transplier
+     it transpliles react code in to plain javascript
+         Babel
+         Vite     
+
+NPM
+  Node Package Manager
+  It installs dependencies from online
+      https://npmjs.org
+  It is part of Node JS
+
+package.json
+   It is uded by NPM tool
+   It is a config file that maintains the dependencies used for your project
+
+How the dependencies are maintained by NPM
+   It maintains two ways
+        Globally
+        Locally
+
+Globally
+  npm install -g bootstrap
+  C:\Users\<govind>\AppData\Roaming\npm\node_modules
+  It installs globally
+  dependencies can be used for any project
+
+Local
+    it maintains node_modules folder under your project
+    dependencies can be used only for that project
+       npm install bootstrap
+
+What is a Component in React?
+    It is a part of a page
+    Custom tags are created by creating a Component
+     
+
+Why the Frontend must not interact with DB?
+    DB credentials and sensitive data will be available in client side (browsere side)
+    There is no security for Data
+
+how will you run the project
+    npm run dev
+    it builds and deploy the project in server
+
+Bootstrap 
+   It is a CSS framework
+Background, table background
+   bg-info, table-info  --> light blue
+      primary           --> Dark blue
+      warning           ---> yellow
+      success           ---> greeen
+      danger            --> red
+      secondary         --> gray
+  
+      m-2  --> margin
+      p-2  --> padding
+      col-n --> occupies n colums out of 12
+
+What will be the file extension in react?
+    It must be JSX (Javascript expression)
+
+What is JSX?
+    It is a javascript expression understood by React engine
+    contains JSX expression syntax
+    JSX expresion contains state, aritmetic expression, logical conditions, ternary expression
+    JSX expresion used in the template
+    JSX expression are enclosed in curly braces
+
+Types of Componnent in React?
+    Class Component --  Stateful Component
+    Functional Component --- Stateless Component
+
+Functional Component
+    It is introduced in React 16 version
+    Arrow function that returns a template
+         export const InterestCalc = ()=>{
+
+              return(<></>)
+         }
+    
+Write a Component to calculate Simple and Compound Interest
+
+How will you maintain state in react functional Component?
+    By default, Functional Component is stateless
+    State can be maintained using  hook
+          useState
+
+What are hooks?
+   Hooks are react library / react functions
+   allows components to access react built-in feature such as 
+          state, 
+          lifecycle behaviour,
+          context,
+          routing,
+          routing parameters
+   without using class component
+
+useState hook
+    access the state in functional component (stateless)
+
+How will you bind the text box value  in state?
+    using onChange event
+    use setter to set the state
+
+When the template get re-render?
+   whenever the state got changed
+
+What is Stateful component?
+   Class component is called stateful
+   state is inbuilt in Class component
+   It is legacy way 
+   it requires extra code such as constructor, render()
+   It is having its own lifecycle methods
+
+
+How will you build a project
+   npm run build
+
+Browser - React Dev Server Interaction
+   Browser makes the request to React Dev server
+   Server returns the transpiled js files of all the components, react engine, react library
+   Browser receives javascript code and runs it
+
+Workflow of Browser
+   index.html --> main.jsx --> App.jsx --> child components
+
+ Class Component                     Functional Component
+ State is in-built                    It is not in-built (Stateless)
+ It is accessed by this.state         It is accessed by useState hook
+ It is complicated to maintain        It is easy to maintain state using hook
+ many state
+ this.setState is used to change      setters are used to change the state
+ the state
+ state and methods are accessed       'this' keyword is not required
+ by 'this' keyword
+ render() is used to render template   render() method is not used to render template
+
+ Overall Functional Componet is easy to maintain state and to write a code in simple
+
+
+
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
